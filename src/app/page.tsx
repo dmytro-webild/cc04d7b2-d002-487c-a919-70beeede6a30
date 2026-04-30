@@ -6,7 +6,6 @@ import FeatureCardTen from '@/components/sections/feature/FeatureCardTen';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroSplitDoubleCarousel from '@/components/sections/hero/HeroSplitDoubleCarousel';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import TeamCardEleven from '@/components/sections/team/TeamCardEleven';
 import { Clock, MapPin, Phone } from "lucide-react";
 
 export default function LandingPage() {

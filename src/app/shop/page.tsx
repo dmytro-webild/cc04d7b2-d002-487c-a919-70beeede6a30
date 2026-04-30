@@ -26,21 +26,13 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Shop",
-          id: "/shop",
-        },
+          name: "Shop",          id: "/shop"},
         {
-          name: "About",
-          id: "/about",
-        },
+          name: "About",          id: "/about"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="Elegance Boutique"
     />
@@ -54,50 +46,20 @@ export default function LandingPage() {
       useInvertedBackground={true}
       products={[
         {
-          id: "p1",
-          name: "Evening Silk Gown",
-          price: "$1,200",
-          variant: "Evening",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-person-with-wavy-texture_23-2150169240.jpg",
-        },
+          id: "p1",          name: "Birkin 30 Togo",          price: "$15,000",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p2",
-          name: "Casual Chic Blazer",
-          price: "$450",
-          variant: "Casual",
-          imageSrc: "http://img.b2bpic.net/free-photo/women-shopping-buying-consumer-products-customer-day-celebration_23-2151623491.jpg",
-        },
+          id: "p2",          name: "Birkin 25 Epsom",          price: "$18,500",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p3",
-          name: "Summer Floral Dress",
-          price: "$320",
-          variant: "Dresses",
-          imageSrc: "http://img.b2bpic.net/free-photo/friends-shopping-second-hand-market_23-2149353700.jpg",
-        },
+          id: "p3",          name: "Birkin 35 Clemence",          price: "$14,200",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p4",
-          name: "Classic Wool Coat",
-          price: "$850",
-          variant: "Evening",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-posing-as-greek-goddess_23-2150099204.jpg",
-        },
+          id: "p4",          name: "Limited Gold Edition",          price: "$22,000",          variant: "Limited",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p5",
-          name: "Everyday Silk Scarf",
-          price: "$150",
-          variant: "Casual",
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-holding-pants_23-2149241324.jpg",
-        },
+          id: "p5",          name: "Birkin 30 Noir",          price: "$16,500",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p6",
-          name: "Luxury Evening Clutch",
-          price: "$290",
-          variant: "Dresses",
-          imageSrc: "http://img.b2bpic.net/free-photo/picture-charming-caucasian-lady-sits-black-leather-armchair-poses-camera_132075-9611.jpg",
-        },
+          id: "p6",          name: "Birkin 25 Etoupe",          price: "$17,900",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop"},
       ]}
-      title="Exquisite Collections"
-      description="Timeless pieces for every occasion."
+      title="Hermès Birkin Collection"
+      description="Timeless treasures, authenticated and curated."
     />
   </div>
 
@@ -105,15 +67,10 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
-      title="Our Network"
-      description="Global distribution partners."
+      title="Global Authentication"
+      description="Our bags pass rigorous verification in key fashion capitals."
       names={[
-        "London",
-        "Paris",
-        "Milan",
-        "New York",
-        "Tokyo",
-      ]}
+        "London",        "Paris",        "Milan",        "New York",        "Tokyo"]}
     />
   </div>
 
@@ -122,41 +79,25 @@ export default function LandingPage() {
       logoText="Elegance Boutique"
       columns={[
         {
-          title: "Menu",
-          items: [
+          title: "Menu",          items: [
             {
-              label: "Home",
-              href: "/",
-            },
+              label: "Home",              href: "/"},
             {
-              label: "Shop",
-              href: "/shop",
-            },
+              label: "Shop",              href: "/shop"},
             {
-              label: "About",
-              href: "/about",
-            },
+              label: "About",              href: "/about"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
         {
-          title: "Info",
-          items: [
+          title: "Info",          items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
             {
-              label: "Returns",
-              href: "#",
-            },
+              label: "Returns",              href: "#"},
           ],
         },
       ]}

@@ -3,7 +3,7 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import BlogCardOne from '@/components/sections/blog/BlogCardOne';
-import ContactCTA from '@/components/sections/contact/ContactCTA';
+import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 
@@ -39,18 +39,13 @@ export default function LandingPage() {
   </div>
 
   <div id="contact-form" data-section="contact-form">
-      <ContactCTA
+      <ContactSplit
       useInvertedBackground={true}
-      background={{
-        variant: "plain"}}
+      background={{ variant: "plain" }}
       tag="Let's Talk"
       title="Contact Us"
       description="Visit us at our boutique to explore our collection of Hermès Birkin bags or reach out for personalized styling advice."
       imageSrc="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"
-      buttons={[
-        {
-          text: "Call Now: 7712 6577",          href: "tel:77126577"},
-      ]}
     />
   </div>
 

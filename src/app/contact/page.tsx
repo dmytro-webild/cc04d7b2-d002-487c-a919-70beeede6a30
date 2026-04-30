@@ -25,14 +25,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        {
-          name: "Home",          id: "/"},
-        {
-          name: "Shop",          id: "/shop"},
-        {
-          name: "About",          id: "/about"},
-        {
-          name: "Contact",          id: "/contact"},
+        { name: "Home", id: "/" },
+        { name: "Shop", id: "/shop" },
+        { name: "About", id: "/about" },
+        { name: "Contact", id: "/contact" },
       ]}
       brandName="Elegance Boutique"
     />
@@ -58,7 +54,7 @@ export default function LandingPage() {
       description="Updates from our boutique."
       blogs={[
         {
-          id: "b1",          title: "New Hermès Arrival",          excerpt: "Discover our latest selection of authentic Birkin bags.",          imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop",          authorName: "Elegance Staff",          authorAvatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop",          date: "2024-05-20",          category: "Updates"},
+          id: "b1",          title: "New Hermès Arrival",          excerpt: "Discover our latest selection of authentic Birkin bags.",          imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop",          authorName: "",          authorAvatar: "",          date: "2024-05-20",          category: "Updates"},
       ]}
     />
   </div>
@@ -69,24 +65,17 @@ export default function LandingPage() {
       columns={[
         {
           title: "Menu",          items: [
-            {
-              label: "Home",              href: "/"},
-            {
-              label: "Shop",              href: "/shop"},
-            {
-              label: "About",              href: "/about"},
-            {
-              label: "Contact",              href: "/contact"},
+            { label: "Home", href: "/" },
+            { label: "Shop", href: "/shop" },
+            { label: "About", href: "/about" },
+            { label: "Contact", href: "/contact" },
           ],
         },
         {
           title: "Info",          items: [
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
-            {
-              label: "Returns",              href: "#"},
+            { label: "Privacy Policy", href: "#" },
+            { label: "Terms of Service", href: "#" },
+            { label: "Returns", href: "#" },
           ],
         },
       ]}

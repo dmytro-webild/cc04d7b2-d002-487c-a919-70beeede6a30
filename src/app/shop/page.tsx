@@ -25,14 +25,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        {
-          name: "Home",          id: "/"},
-        {
-          name: "Shop",          id: "/shop"},
-        {
-          name: "About",          id: "/about"},
-        {
-          name: "Contact",          id: "/contact"},
+        { name: "Home", id: "/" },
+        { name: "Shop", id: "/shop" },
+        { name: "About", id: "/about" },
+        { name: "Contact", id: "/contact" },
       ]}
       brandName="Elegance Boutique"
     />
@@ -46,17 +42,17 @@ export default function LandingPage() {
       useInvertedBackground={true}
       products={[
         {
-          id: "p1",          name: "Birkin 30 Togo",          price: "$15,000",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop"},
+          id: "p1",          name: "Birkin 30 Togo",          price: "$15,000",          imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p2",          name: "Birkin 25 Epsom",          price: "$18,500",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop"},
+          id: "p2",          name: "Birkin 25 Epsom",          price: "$18,500",          imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p3",          name: "Birkin 35 Clemence",          price: "$14,200",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"},
+          id: "p3",          name: "Birkin 35 Clemence",          price: "$14,200",          imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p4",          name: "Limited Gold Edition",          price: "$22,000",          variant: "Limited",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop"},
+          id: "p4",          name: "Limited Gold Edition",          price: "$22,000",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p5",          name: "Birkin 30 Noir",          price: "$16,500",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop"},
+          id: "p5",          name: "Birkin 30 Noir",          price: "$16,500",          imageSrc: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop"},
         {
-          id: "p6",          name: "Birkin 25 Etoupe",          price: "$17,900",          variant: "Birkin",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop"},
+          id: "p6",          name: "Birkin 25 Etoupe",          price: "$17,900",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop"},
       ]}
       title="Hermès Birkin Collection"
       description="Timeless treasures, authenticated and curated."
@@ -69,8 +65,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Global Authentication"
       description="Our bags pass rigorous verification in key fashion capitals."
-      names={[
-        "London",        "Paris",        "Milan",        "New York",        "Tokyo"]}
+      names={[]}
     />
   </div>
 
@@ -80,24 +75,17 @@ export default function LandingPage() {
       columns={[
         {
           title: "Menu",          items: [
-            {
-              label: "Home",              href: "/"},
-            {
-              label: "Shop",              href: "/shop"},
-            {
-              label: "About",              href: "/about"},
-            {
-              label: "Contact",              href: "/contact"},
+            { label: "Home", href: "/" },
+            { label: "Shop", href: "/shop" },
+            { label: "About", href: "/about" },
+            { label: "Contact", href: "/contact" },
           ],
         },
         {
           title: "Info",          items: [
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
-            {
-              label: "Returns",              href: "#"},
+            { label: "Privacy Policy", href: "#" },
+            { label: "Terms of Service", href: "#" },
+            { label: "Returns", href: "#" },
           ],
         },
       ]}

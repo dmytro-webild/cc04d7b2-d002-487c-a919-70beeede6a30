@@ -6,9 +6,7 @@ import FeatureCardTen from '@/components/sections/feature/FeatureCardTen';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroSplitDoubleCarousel from '@/components/sections/hero/HeroSplitDoubleCarousel';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TeamCardEleven from '@/components/sections/team/TeamCardEleven';
-import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
 import { Clock, MapPin, Phone } from "lucide-react";
 
 export default function LandingPage() {
@@ -81,26 +79,6 @@ export default function LandingPage() {
       ]}
       title="Signature Hermès Services"
       description="Premium authentication and luxury concierge service in Doha."
-    />
-  </div>
-
-  <div id="testimonials" data-section="testimonials">
-      <TestimonialCardSixteen
-      animationType="slide-up"
-      textboxLayout="split"
-      useInvertedBackground={false}
-      testimonials={[
-        { id: "1", name: "Sarah Ahmed", role: "Collector", company: "Doha Fashion", rating: 5, imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop" },
-        { id: "2", name: "Fatima Al-Sayed", role: "Architect", company: "DesignCo", rating: 5, imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop" },
-        { id: "3", name: "Layla Khalil", role: "Editor", company: "Style Daily", rating: 5, imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop" }
-      ]}
-      kpiItems={[
-        { value: "100+", label: "Authentic Bags" },
-        { value: "500+", label: "Satisfied Clients" },
-        { value: "4.9/5", label: "Avg Rating" }
-      ]}
-      title="Collector Reflections"
-      description="Authenticity and elegance confirmed by our discerning clients."
     />
   </div>
 

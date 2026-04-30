@@ -41,23 +41,17 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroSplitDoubleCarousel
       background={{ variant: "gradient-bars" }}
-      title="Redefining Everyday Elegance"
-      description="Discover our meticulously curated collection of luxury fashion, designed for the modern woman who values both style and substance."
+      title="The Ultimate Hermès Collection"
+      description="Discover our meticulously curated collection of authentic Birkin bags, designed for the modern woman who values timeless elegance."
       leftCarouselItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/image-stylsh-beautiful-woman-looking-surprised-shocked-reaction-camera-posing-trench-coat_1258-120708.jpg", imageAlt: "Collection 1" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/stylish-happy-girl-shopping-portrait-modern-woman-with-shop-bag-laughing-smiling-satisfied_1258-120470.jpg", imageAlt: "Collection 2" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/friends-shopping-second-hand-market_23-2149353746.jpg", imageAlt: "Collection 3" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/gorgeous-blonde-fashion-model-sits-white-suit-soft-armchair_8353-5485.jpg", imageAlt: "Collection 4" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/woman-fancy-black-dress_1303-13867.jpg", imageAlt: "Collection 5" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/beautiful-sexy-model-woman-shiny-lace-evening-dress-posing-sitting-chair-beige-color_285396-7779.jpg", imageAlt: "Collection 6" }
+        { imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 1" },
+        { imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 2" },
+        { imageSrc: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 3" }
       ]}
       rightCarouselItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-with-wavy-hair-dressed-skirt-light-blouse-white-jacket-sits-chair_197531-33594.jpg", imageAlt: "Detail 1" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/beauty-fashion-concept-full-length-shot-happy-young-woman-luxury-black-dress-jewelry-h_1258-161427.jpg", imageAlt: "Detail 2" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/luxury-blond-woman-black-dress-posing-chair-apartments_613910-7016.jpg", imageAlt: "Detail 3" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-women-shopping-together_23-2149241323.jpg", imageAlt: "Detail 4" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-curly-haired-woman-classic-style-white-suit-sitting-posing-stairs-beautiful-caucasian-bride-model-girl-wedding-fashionable-clothes-wedding-style_8353-12571.jpg", imageAlt: "Detail 5" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/attractive-elegant-lady-white-suit-touches-hair-blonde-lady-skirt-jacket-blouse-poses-i_197531-33590.jpg", imageAlt: "Detail 6" }
+        { imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 4" },
+        { imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 5" },
+        { imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 6" }
       ]}
       buttons={[{ text: "Shop Now", href: "/shop" }, { text: "Explore Collection", href: "/shop" }]}
     />
@@ -72,21 +66,21 @@ export default function LandingPage() {
         {
           title: "Visiting Hours",          description: "3:00 PM - 11:00 PM, Sunday to Saturday.",          items: [{ icon: Clock, text: "Open 7 days a week" }],
           reverse: false,
-          media: { imageSrc: "http://img.b2bpic.net/free-photo/owner-getting-ready-reopening_23-2149142189.jpg", imageAlt: "Visit" }
+          media: { imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin In Boutique" }
         },
         {
           title: "Our Location",          description: "Building No 25, Zone 61, Street 900, Doha.",          items: [{ icon: MapPin, text: "Central Location" }],
           reverse: true,
-          media: { imageSrc: "http://img.b2bpic.net/free-photo/sharming-elegant-young-african-american-woman-with-long-curly-hair-wearing-jumpsuit-posing-cafe-indoor_627829-5563.jpg", imageAlt: "Location" }
+          media: { imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop", imageAlt: "Location" }
         },
         {
-          title: "Customer Support",          description: "Contact us directly via phone for inquiries.",          items: [{ icon: Phone, text: "7712 6577" }],
+          title: "Customer Support",          description: "Contact us directly via phone for inquiries about our Birkin inventory.",          items: [{ icon: Phone, text: "7712 6577" }],
           reverse: false,
-          media: { imageSrc: "http://img.b2bpic.net/free-photo/portrait-sexy-female-with-blond-curly-hair_613910-7022.jpg", imageAlt: "Phone" }
+          media: { imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin Closeup" }
         }
       ]}
-      title="Our Signature Services"
-      description="Premium customer service in Doha, tailored to your needs."
+      title="Signature Hermès Services"
+      description="Premium authentication and luxury concierge service in Doha."
     />
   </div>
 
@@ -96,17 +90,17 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Sarah Ahmed", role: "Collector", company: "Doha Fashion", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/woman-jacket-street-outdoor-shopping_1157-4260.jpg" },
-        { id: "2", name: "Fatima Al-Sayed", role: "Architect", company: "DesignCo", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/gorgeous-young-woman-holding-shopping-bags_23-2148316146.jpg" },
-        { id: "3", name: "Layla Khalil", role: "Editor", company: "Style Daily", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-brunette-young-woman-taking-selfie-smartphone-her-dressing-room-wardrobe-she-showing-peace-kiss-she-wearing-stylish-clothes_197531-1706.jpg" }
+        { id: "1", name: "Sarah Ahmed", role: "Collector", company: "Doha Fashion", rating: 5, imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop" },
+        { id: "2", name: "Fatima Al-Sayed", role: "Architect", company: "DesignCo", rating: 5, imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop" },
+        { id: "3", name: "Layla Khalil", role: "Editor", company: "Style Daily", rating: 5, imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop" }
       ]}
       kpiItems={[
-        { value: "100+", label: "Happy Clients" },
-        { value: "500+", label: "Products Sold" },
+        { value: "100+", label: "Authentic Bags" },
+        { value: "500+", label: "Satisfied Clients" },
         { value: "4.9/5", label: "Avg Rating" }
       ]}
-      title="Client Reflections"
-      description="Excellence defined by those who experience it."
+      title="Collector Reflections"
+      description="Authenticity and elegance confirmed by our discerning clients."
     />
   </div>
 
@@ -121,7 +115,7 @@ export default function LandingPage() {
           title: "Info",          items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }, { label: "Returns", href: "#" }]
         }
       ]}
-      copyrightText="© 2024 Elegance Boutique."
+      copyrightText="© 2024 Elegance Boutique. Specialized in Hermès Birkin authentication."
     />
   </div>
       </ReactLenis>

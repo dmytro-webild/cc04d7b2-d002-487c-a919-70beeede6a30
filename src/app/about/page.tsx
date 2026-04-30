@@ -26,14 +26,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        {
-          name: "Home",          id: "/"},
-        {
-          name: "Shop",          id: "/shop"},
-        {
-          name: "About",          id: "/about"},
-        {
-          name: "Contact",          id: "/contact"},
+        { name: "Home", id: "/" },
+        { name: "Shop", id: "/shop" },
+        { name: "About", id: "/about" },
+        { name: "Contact", id: "/contact" },
       ]}
       brandName="Elegance Boutique"
     />
@@ -66,24 +62,17 @@ export default function LandingPage() {
       columns={[
         {
           title: "Menu",          items: [
-            {
-              label: "Home",              href: "/"},
-            {
-              label: "Shop",              href: "/shop"},
-            {
-              label: "About",              href: "/about"},
-            {
-              label: "Contact",              href: "/contact"},
+            { label: "Home", href: "/" },
+            { label: "Shop", href: "/shop" },
+            { label: "About", href: "/about" },
+            { label: "Contact", href: "/contact" },
           ],
         },
         {
           title: "Info",          items: [
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
-            {
-              label: "Returns",              href: "#"},
+            { label: "Privacy Policy", href: "#" },
+            { label: "Terms of Service", href: "#" },
+            { label: "Returns", href: "#" },
           ],
         },
       ]}

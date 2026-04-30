@@ -26,21 +26,13 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Shop",
-          id: "/shop",
-        },
+          name: "Shop",          id: "/shop"},
         {
-          name: "About",
-          id: "/about",
-        },
+          name: "About",          id: "/about"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="Elegance Boutique"
     />
@@ -50,16 +42,14 @@ export default function LandingPage() {
       <ContactCTA
       useInvertedBackground={true}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Let's Talk"
       title="Contact Us"
-      description="Visit us at our boutique or reach out for personalized styling advice."
+      description="Visit us at our boutique to explore our collection of Hermès Birkin bags or reach out for personalized styling advice."
+      imageSrc="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"
       buttons={[
         {
-          text: "Call Now: 7712 6577",
-          href: "tel:77126577",
-        },
+          text: "Call Now: 7712 6577",          href: "tel:77126577"},
       ]}
     />
   </div>
@@ -73,15 +63,7 @@ export default function LandingPage() {
       description="Updates from our boutique."
       blogs={[
         {
-          id: "b1",
-          title: "New Season Arrival",
-          excerpt: "The summer collection is here.",
-          imageSrc: "http://img.b2bpic.net/free-photo/energized-friendly-goodlooking-blond-s-woman-silver-stylish-dress-sunglasses-show-peace-victory-g_1258-136491.jpg",
-          authorName: "Elegance Staff",
-          authorAvatar: "http://img.b2bpic.net/free-photo/smiley-woman-holding-shopping-bags-medium-shot_23-2149313457.jpg",
-          date: "2024-05-20",
-          category: "Updates",
-        },
+          id: "b1",          title: "New Hermès Arrival",          excerpt: "Discover our latest selection of authentic Birkin bags.",          imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop",          authorName: "Elegance Staff",          authorAvatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop",          date: "2024-05-20",          category: "Updates"},
       ]}
     />
   </div>
@@ -91,41 +73,25 @@ export default function LandingPage() {
       logoText="Elegance Boutique"
       columns={[
         {
-          title: "Menu",
-          items: [
+          title: "Menu",          items: [
             {
-              label: "Home",
-              href: "/",
-            },
+              label: "Home",              href: "/"},
             {
-              label: "Shop",
-              href: "/shop",
-            },
+              label: "Shop",              href: "/shop"},
             {
-              label: "About",
-              href: "/about",
-            },
+              label: "About",              href: "/about"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
         {
-          title: "Info",
-          items: [
+          title: "Info",          items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
             {
-              label: "Returns",
-              href: "#",
-            },
+              label: "Returns",              href: "#"},
           ],
         },
       ]}

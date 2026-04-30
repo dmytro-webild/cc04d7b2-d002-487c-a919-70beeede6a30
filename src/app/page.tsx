@@ -42,14 +42,14 @@ export default function LandingPage() {
       title="The Ultimate Hermès Collection"
       description="Discover our meticulously curated collection of authentic Birkin bags, designed for the modern woman who values timeless elegance."
       leftCarouselItems={[
-        { imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 1" },
-        { imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 2" },
+        { imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop&_wi=1", imageAlt: "Birkin 1" },
+        { imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop&_wi=1", imageAlt: "Birkin 2" },
         { imageSrc: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 3" }
       ]}
       rightCarouselItems={[
-        { imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 4" },
-        { imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 5" },
-        { imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin 6" }
+        { imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop&_wi=1", imageAlt: "Birkin 4" },
+        { imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop&_wi=1", imageAlt: "Birkin 5" },
+        { imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop&_wi=2", imageAlt: "Birkin 6" }
       ]}
       buttons={[{ text: "Shop Now", href: "/shop" }, { text: "Explore Collection", href: "/shop" }]}
     />
@@ -64,17 +64,17 @@ export default function LandingPage() {
         {
           title: "Visiting Hours",          description: "3:00 PM - 11:00 PM, Sunday to Saturday.",          items: [{ icon: Clock, text: "Open 7 days a week" }],
           reverse: false,
-          media: { imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin In Boutique" }
+          media: { imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop&_wi=2", imageAlt: "Birkin In Boutique" }
         },
         {
           title: "Our Location",          description: "Building No 25, Zone 61, Street 900, Doha.",          items: [{ icon: MapPin, text: "Central Location" }],
           reverse: true,
-          media: { imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop", imageAlt: "Location" }
+          media: { imageSrc: "https://images.unsplash.com/photo-1616053736735-0b04a9d70088?q=80&w=800&auto=format&fit=crop&_wi=2", imageAlt: "Location" }
         },
         {
           title: "Customer Support",          description: "Contact us directly via phone for inquiries about our Birkin inventory.",          items: [{ icon: Phone, text: "7712 6577" }],
           reverse: false,
-          media: { imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop", imageAlt: "Birkin Closeup" }
+          media: { imageSrc: "https://images.unsplash.com/photo-1594223274512-ad48835065a7?q=80&w=800&auto=format&fit=crop&_wi=2", imageAlt: "Birkin Closeup" }
         }
       ]}
       title="Signature Hermès Services"

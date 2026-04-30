@@ -48,11 +48,11 @@ export default function LandingPage() {
         {
           id: "p3",          name: "Birkin 35 Clemence",          price: "$14,200",          imageSrc: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop", variant: "default"},
         {
-          id: "p4",          name: "Limited Gold Edition",          price: "$22,000",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop", variant: "default"},
+          id: "p4",          name: "Limited Gold Edition",          price: "$22,000",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop&_wi=1", variant: "default"},
         {
           id: "p5",          name: "Birkin 30 Noir",          price: "$16,500",          imageSrc: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop", variant: "default"},
         {
-          id: "p6",          name: "Birkin 25 Etoupe",          price: "$17,900",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop", variant: "default"},
+          id: "p6",          name: "Birkin 25 Etoupe",          price: "$17,900",          imageSrc: "https://images.unsplash.com/photo-1605217659508-316499881335?q=80&w=800&auto=format&fit=crop&_wi=2", variant: "default"},
       ]}
       title="Hermès Birkin Collection"
       description="Timeless treasures, authenticated and curated."

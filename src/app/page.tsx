@@ -59,7 +59,7 @@ export default function LandingPage() {
       description="Discover our meticulously curated collection of luxury fashion, designed for the modern woman who values both style and substance."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/image-stylsh-beautiful-woman-looking-surprised-shocked-reaction-camera-posing-trench-coat_1258-120708.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/image-stylsh-beautiful-woman-looking-surprised-shocked-reaction-camera-posing-trench-coat_1258-120708.jpg?_wi=1",
           imageAlt: "Collection 1",
         },
         {
@@ -187,7 +187,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/owner-getting-ready-reopening_23-2149142189.jpg",
             imageAlt: "Visit",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/image-stylsh-beautiful-woman-looking-surprised-shocked-reaction-camera-posing-trench-coat_1258-120708.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/image-stylsh-beautiful-woman-looking-surprised-shocked-reaction-camera-posing-trench-coat_1258-120708.jpg?_wi=2",
           imageAlt: "luxury boutique fashion model elegant",
         },
         {
@@ -204,7 +204,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/sharming-elegant-young-african-american-woman-with-long-curly-hair-wearing-jumpsuit-posing-cafe-indoor_627829-5563.jpg",
             imageAlt: "Location",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-jacket-street-outdoor-shopping_1157-4260.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-jacket-street-outdoor-shopping_1157-4260.jpg?_wi=1",
           imageAlt: "luxury boutique fashion model elegant",
         },
         {
@@ -221,7 +221,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/portrait-sexy-female-with-blond-curly-hair_613910-7022.jpg",
             imageAlt: "Phone",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/gorgeous-young-woman-holding-shopping-bags_23-2148316146.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/gorgeous-young-woman-holding-shopping-bags_23-2148316146.jpg?_wi=1",
           imageAlt: "luxury boutique fashion model elegant",
         },
       ]}
@@ -241,7 +241,7 @@ export default function LandingPage() {
           role: "Collector",
           company: "Doha Fashion",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-jacket-street-outdoor-shopping_1157-4260.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-jacket-street-outdoor-shopping_1157-4260.jpg?_wi=2",
         },
         {
           id: "2",
@@ -249,7 +249,7 @@ export default function LandingPage() {
           role: "Architect",
           company: "DesignCo",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/gorgeous-young-woman-holding-shopping-bags_23-2148316146.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/gorgeous-young-woman-holding-shopping-bags_23-2148316146.jpg?_wi=2",
         },
         {
           id: "3",
@@ -339,7 +339,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/positive-curly-haired-woman-shopper-rests-after-making-purchases-mall-dressed-fashionable-clothes-surrounded-by-shopping-bags-looks-gladfully-away-poses-against-blurred-urban-background_273609-59142.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/image-stylsh-beautiful-woman-looking-surprised-shocked-reaction-camera-posing-trench-coat_1258-120708.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/image-stylsh-beautiful-woman-looking-surprised-shocked-reaction-camera-posing-trench-coat_1258-120708.jpg?_wi=3",
           imageAlt: "Front view of smiley woman posing with shopping bags",
         },
       ]}
